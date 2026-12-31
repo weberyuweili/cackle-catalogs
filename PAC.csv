@@ -3,7 +3,7 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90077440,Burga Samsung S26 Ultra Tough Magsafe Case Pillow Talk,79.95,34.76,6,DN_09_S26ULTRA_TH-MAGNETIC,4772256920284
 90078535,Burga iPhone 18 Pro Tough Magsafe Case Sakura,79.95,41.71,67,SR_01_IP18PRO_TH-MAGSAFE,4772257400105
 90078540,Burga iPhone 18 Pro Max Tough Magsafe Case Sakura,79.95,41.71,0,SR_01_IP18PROMAX_TH-MAGSAFE,4772257481128
-90078545,Burga iPhone 18 Pro Tough Magsafe Case Sweet Treat,79.95,41.71,1,DO_01_IP18PRO_TH-MAGSAFE,4772257392066
+90078545,Burga iPhone 18 Pro Tough Magsafe Case Sweet Treat,79.95,41.71,0,DO_01_IP18PRO_TH-MAGSAFE,4772257392066
 90078550,Burga iPhone 18 Pro Max Tough Magsafe Case Sweet Treat,79.95,41.71,0,DO_01_IP18PROMAX_TH-MAGSAFE,4772257479781
 90078555,Burga iPhone 18 Pro Tough Magsafe Case Pomegranate,79.95,41.71,22,GK_12_IP18PRO_TH-MAGSAFE,4772257403823
 90078560,Burga iPhone 18 Pro Max Tough Magsafe Case Pomegranate,79.95,41.71,0,GK_12_IP18PROMAX_TH-MAGSAFE,4772257476179
@@ -133,9 +133,9 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 80004500,Mobling Samsung A57 Folio Wallet Case Black,59.95,26.07,0,,9420311524292
 80004515,Mobling Samsung A37 Folio Wallet Case Black,59.95,26.07,129,,9420311524308
 80004530,Mobling Samsung A27 Folio Wallet Case Black,59.95,26.07,121,,9420311524315
-80004590,Mobling iPh 18 Pro Max/17 PM 3m Eco Drop Case Clear,59.95,26.07,197,,9420311524803
+80004590,Mobling iPh 18 Pro Max/17 PM 3m Eco Drop Case Clear,59.95,26.07,182,,9420311524803
 80004595,Mobling iPhone 18 Pro/17Pro 3m Eco Drop Case Clear,59.95,26.07,0,,9420311524810
-80004600,Mobling iPh 18 Pro Max/17 PM Silicone Eco Case Black,59.95,26.07,101,,9420311524834
+80004600,Mobling iPh 18 Pro Max/17 PM Silicone Eco Case Black,59.95,26.07,96,,9420311524834
 80004605,Mobling iPhone 18 Pro/17 Pro Silicone Eco Case Black,59.95,26.07,57,,9420311524841
 80004620,Mobling Magnetic Wallet with Card Pocket and Stand Black,59.95,26.07,0,,9420311524889
 80004635,Mobling Samsung S26FE 3m Eco Drop Case Magsafe Clear,59.95,26.07,54,,9420311524827
@@ -507,7 +507,7 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90066865,Samsung Z Flip7 Capella Magnet Case Frosted Black,129.00,72.91,0,GP-FPF766PGBTW,8800283303421
 90066870,Samsung Z Flip7 ThinFit Magnet Case Black,129.00,72.91,0,GP-FPF766PGABW,8800283303346
 90066875,Samsung Z Fold7 Carbon Shield Back Cover Black,139.00,78.57,0,EF-XF966SBEGWW,8806097469179
-90066905,Samsung Z Fold7 Clear Grip Back Cover Clear,69.00,39.00,11,EF-QF966CTEGWW,8806097469209
+90066905,Samsung Z Fold7 Clear Grip Back Cover Clear,69.00,39.00,10,EF-QF966CTEGWW,8806097469209
 90066920,Samsung Z Fold7 Clear Magnet Case Clear,79.00,44.65,0,GP-FFF966YCATW,4897138060497
 90066925,Samsung Z Fold7 Capella Magnet Case Frost Black,129.00,72.91,0,GP-FPF966PGBTW,8800283303582
 90066930,Samsung Z Fold7 ThinFit Magnet Case Black,129.00,72.91,0,GP-FPF966PGABW,8800283303506
@@ -1021,21 +1021,21 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90077580,Otterbox iPhone Duo Defender Pro XT Black,149.95,84.60,221,77-001000,840434775286
 90077630,Otterbox iPhone 18 Pro Defender Pro Purple,129.95,67.80,0,77-000955,840434774876
 90077635,Otterbox iPhone 18 Pro Defender Pro Black,129.95,67.80,0,77-000938,840434774722
-90077645,Otterbox iPhone 18 Pro/17 Pro Defender Pro XT Clear/Black,129.95,67.80,425,77-000978,840434775088
-90077690,Otterbox iPhone 18 Pro/17 Pro Lumen Black,89.95,46.93,77,77-001170,840434776931
+90077645,Otterbox iPhone 18 Pro/17 Pro Defender Pro XT Clear/Black,129.95,67.80,415,77-000978,840434775088
+90077690,Otterbox iPhone 18 Pro/17 Pro Lumen Black,89.95,46.93,67,77-001170,840434776931
 90077705,Otterbox iPhone 18 Pro/17 Pro Lumen Clear Clear,89.95,46.93,0,77-001114,840434776399
-90077710,Otterbox iPhone 18 Pro/17 Pro Lumen Clear Stardust,89.95,46.93,4,77-001121,840434776467
-90077755,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Purple,109.95,57.40,66,77-001218,840434777419
-90077760,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Black,109.95,57.40,252,77-001206,840434777297
-90077765,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Blue,109.95,57.40,58,77-001212,840434777358
+90077710,Otterbox iPhone 18 Pro/17 Pro Lumen Clear Stardust,89.95,46.93,0,77-001121,840434776467
+90077755,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Purple,109.95,57.40,56,77-001218,840434777419
+90077760,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Black,109.95,57.40,242,77-001206,840434777297
+90077765,Otterbox iPhone 18 Pro/17 Pro Symmetry Stand Clear/Blue,109.95,57.40,48,77-001212,840434777358
 90077795,Otterbox iPhone 18 Pro Max Defender Pro Purple,129.95,67.80,0,77-000975,840434775057
 90077800,Otterbox iPhone 18 Pro Max Defender Pro Black,129.95,67.80,0,77-000958,840434774906
 90077810,Otterbox iPh 18 Pro Max/17 PM Defender Pro XT Clear/Black,129.95,67.80,0,77-000989,840434775187
-90077855,Otterbox iPh 18 Pro Max/17 PM Lumen Black,89.95,46.93,145,77-001176,840434776993
+90077855,Otterbox iPh 18 Pro Max/17 PM Lumen Black,89.95,46.93,130,77-001176,840434776993
 90077870,Otterbox iPh 18 Pro Max/17 PM Lumen Clear,89.95,46.93,0,77-001142,840434776672
 90077875,Otterbox iPh 18 Pro Max/17 PM Lumen Clear Stardust,89.95,46.93,0,77-001149,840434776733
 90077920,Otterbox iPh 18 Pro Max/17 PM Symmetry Stand Clear/Purple,109.95,57.40,0,77-001233,840434777563
-90077925,Otterbox iPh 18 Pro Max/17 PM Symmetry Stand Clear/Black,109.95,57.40,14,77-001221,840434777440
+90077925,Otterbox iPh 18 Pro Max/17 PM Symmetry Stand Clear/Black,109.95,57.40,9,77-001221,840434777440
 90077930,Otterbox iPh 18 Pro Max/17 PM Symmetry Stand Clear/Blue,109.95,57.40,0,77-001227,840434777501
 90078355,Otterbox Samsung S26FE Defender Black,129.95,67.80,0,77-000840,840434772810
 90079845,Otterbox Samsung A57 React Black,49.95,28.20,0,77-000446,840434758869
@@ -1324,7 +1324,7 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90077995,Samsung Z Fold8 Ultra Anti-reflecting Film Transparent,35.00,19.78,0,EF-UF976CTEGWW,8806099229429
 90078155,Samsung Z Flip8 Anti-reflecting Film Transparent,35.00,19.78,0,EF-UF776CTEGWW,8806099229450
 90078325,Zagg Samsung S26FE Glass Elite Screen Protector Clear,49.95,23.89,11,200122580,840390395214
-90078370,Otterbox Samsung S26FE Glass Screen Protector Clear,49.95,17.37,15,77-000867,840434773084
+90078370,Otterbox Samsung S26FE Glass Screen Protector Clear,49.95,17.37,12,77-000867,840434773084
 90079265,Zagg Samsung S26FE Glass+ ISIM Screen Protector Clear  - 5pk,34.95,15.96,0,200122920,840390398338
 90079595,Zagg ISOD Elite Large Plus Film order in qty's of 10,69.95,34.76,0,200220659,840390375964
 90079850,Otterbox Samsung A57 Glass Screen Protector Clear,49.95,28.20,0,77-000756,840434767960
@@ -1376,9 +1376,9 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90024915,Creative Pebble 2.0 Speaker USB - Black,59.95,34.88,46,51MF1680AA000,054651192027
 90024920,Creative Pebble 2.0 Speaker USB - White,54.95,34.88,74,51MF1680AA001,054651192133
 90027660,Creative Pebble Plus 2.1 Speaker USB Black,109.95,60.84,51,51MF0480AA000,054651192454
-90032875,Creative Pebble V2 USB-C Powered Speaker Black,69.95,44.40,47,51MF1695AA000,54651192935
+90032875,Creative Pebble V2 USB-C Powered Speaker Black,69.95,44.40,46,51MF1695AA000,54651192935
 90052105,Creative Katana V2X Gaming Soundbar with Subwoofer Black,559.95,355.45,0,51MF8400AA001,054651195387
-90071460,Soundcore Select 4 Go Bluetooth Speaker Black,59.00,33.35,6,A31X1012,194644249007
+90071460,Soundcore Select 4 Go Bluetooth Speaker Black,59.00,33.35,5,A31X1012,194644249007
 90077515,Creative XF1 Desktop Speakers Hi-Resolution Bluetooth® 6.0 Black,399.95,271.27,4,51MF1730AA000,5390660197031
 90077520,Creative XF1 Desktop Speakers Hi-Resolution Bluetooth® 6.0 White,399.95,271.27,4,90077520,054651197114
 40034640,Samsung Buds Core  Black,0.00,66.11,0,SM-R410NZKAASA,8806097406631
@@ -1472,7 +1472,7 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 80004275,Mobling Magnetic Cable USB-C to USB-C - 1.2m Black,39.95,17.37,728,,9420311523172
 80004280,Mobling Magnetic Cable USB-C to USB-C - 1.2m Pink,39.95,17.37,501,,9420311523189
 90018542,Samsung Data/Charge Cable Combo USB Type C to Micro USB White,19.95,13.01,0,EP-DG930DWEGWW,8806088571447
-90032590,Samsung Data/Charge Cable USB-C to USB-C (3A) Black,19.95,13.01,104,EP-DA705BBEGWW,8801643993566
+90032590,Samsung Data/Charge Cable USB-C to USB-C (3A) Black,19.95,13.01,103,EP-DA705BBEGWW,8801643993566
 90043270,Samsung Charging 1.8m Cable (3A) Black,35.00,19.78,0,EP-DX310JBEGWW,8806094043716
 90043280,Samsung Charging 1.8m Cable (5A) Black,45.00,25.43,108,EP-DX510JBEGWW,8806094293500
 90053305,Otterbox 2m Premium Pro Cable Lightning to C 60W Black,59.95,31.28,0,78-80890,840262378871
@@ -1533,7 +1533,7 @@ Item Code,Item Description,RRP,Unit Price,Stock on Hand,Supplier Stock Code,GTIN
 90074295,Mophie 67W Wall Charger Speedport GaN 2C + Cable White,109.95,52.60,10,409919996,840390369574
 90074300,Mophie 100W Wall Charger Speedport GaN Dual USB C White,139.95,66.85,2,409920004,840390369659
 90074485,ITSKINS Hybrid Charging Pod Universal Watch and Airpod Black,29.95,15.63,0,SAMW-ITCHG-BLCK,4894995008662
-90075110,Samsung Wireless Charger Qi2 25W Dark Gray,69.00,37.20,25,EP-P2900BBEGWW,8806097912835
+90075110,Samsung Wireless Charger Qi2 25W Dark Gray,69.00,37.20,24,EP-P2900BBEGWW,8806097912835
 90075115,Samsung Wireless Charger Qi2 25W + TA Dark Gray,129.00,69.55,120,EP-P2900TBEGAU,8806097961505
 90076195,Mophie USB-C Cable 1M Essential 60W Braided White,24.95,10.85,0,409912186,840056189089
 90076200,Mophie USB-C Cable 2M Essential 60W Braided White,29.95,13.01,9,409912187,840056189096
